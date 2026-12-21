@@ -8,7 +8,7 @@ My solutions to LeetCode’s [SQL 50 study plan](https://leetcode.com/studyplan/
 
 | Topic | Folder | Solved |
 |---|---|---|
-| Select | `01-select` | 0 / 5 |
+| Select | `01-select` | 1 / 5 |
 | Basic Joins | `02-basic-joins` | 0 / 9 |
 | Basic Aggregate Functions | `03-aggregates` | 0 / 8 |
 | Sorting and Grouping | `04-sorting-grouping` | 0 / 7 |
